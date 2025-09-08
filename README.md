@@ -83,7 +83,3 @@ yaml
 Copy code
 
 ---
-
-👉 You can directly use this README (replace `Abhijit Kumar` + repo link).  
-
-Do you want me to also create a **requirements.txt** for this recommender project (so GitHub users can install easily)?
